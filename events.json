@@ -1,13 +1,5 @@
 {
   "calendar_name": "Olly",
   "timezone": "Pacific/Honolulu",
-  "events": [
-    {
-      "title": "TEST - delete me",
-      "start": "2026-12-12T10:00",
-      "end": "2026-12-12T11:00",
-      "location": "Honolulu",
-      "id": "2390c29503244346"
-    }
-  ]
+  "events": []
 }
