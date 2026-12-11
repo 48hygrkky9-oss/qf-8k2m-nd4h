@@ -29,6 +29,13 @@
       "start": "2026-12-11",
       "end": "2026-12-12",
       "allDay": true
+    },
+    {
+      "id": "professor-resume-20261218",
+      "title": "Email professor to update him about my resume",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "allDay": true
     }
   ]
 }
