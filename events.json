@@ -1,5 +1,34 @@
 {
   "calendar_name": "Olly",
   "timezone": "Pacific/Honolulu",
-  "events": []
+  "events": [
+    {
+      "id": "work-20261214",
+      "title": "Work",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "allDay": true
+    },
+    {
+      "id": "work-20261215",
+      "title": "Work",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "allDay": true
+    },
+    {
+      "id": "work-20261216",
+      "title": "Work",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "allDay": true
+    },
+    {
+      "id": "dentist-20261218",
+      "title": "Call the dentist to set up an appointment",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "allDay": true
+    }
+  ]
 }
