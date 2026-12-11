@@ -36,6 +36,13 @@
       "start": "2026-12-18",
       "end": "2026-12-19",
       "allDay": true
+    },
+    {
+      "id": "clean-desk-20261211",
+      "title": "Clean my desk",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "allDay": true
     }
   ]
 }
