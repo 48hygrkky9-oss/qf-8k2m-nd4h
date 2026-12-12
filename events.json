@@ -24,10 +24,10 @@
       "allDay": true
     },
     {
-      "id": "dentist-20261211",
+      "id": "dentist-20261214",
       "title": "Call the dentist to set up an appointment",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
       "allDay": true
     },
     {
@@ -38,10 +38,10 @@
       "allDay": true
     },
     {
-      "id": "clean-desk-20261211",
+      "id": "clean-desk-20261215",
       "title": "Clean my desk",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
       "allDay": true
     },
     {
