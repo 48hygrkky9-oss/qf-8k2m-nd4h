@@ -43,6 +43,13 @@
       "start": "2026-12-11",
       "end": "2026-12-12",
       "allDay": true
+    },
+    {
+      "id": "test-olly-20261214",
+      "title": "Test event (from Olly)",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "allDay": true
     }
   ]
 }
